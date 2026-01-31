@@ -5,6 +5,7 @@ public class UserInfo {
     public UserInfo(String id, String name) {
         this.id = id;
         this.name = name;
+        
     }
 
     public String getId() {
@@ -14,4 +15,5 @@ public class UserInfo {
     public String getName() {
         return name;
     }
+    
 }
